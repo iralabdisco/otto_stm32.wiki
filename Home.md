@@ -1,2 +1,2 @@
 Welcome to the otto wiki!
-This is a test
+You can find all the info about the project here
