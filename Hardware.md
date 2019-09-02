@@ -8,6 +8,8 @@ NUCLEO-F767ZI
 
 [User manual STM32 Nucleo-144 boards](https://www.st.com/content/ccc/resource/technical/document/user_manual/group0/26/49/90/2e/33/0d/4a/da/DM00244518/files/DM00244518.pdf/jcr:content/translations/en.DM00244518.pdf)
 
+[STM32F767xx datasheet](https://www.st.com/resource/en/datasheet/stm32f767zi.pdf)
+
 ### Motors
 RE 40 Ø40 mm, Graphite Brushes, 150 Watt
 
