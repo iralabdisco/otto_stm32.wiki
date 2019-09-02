@@ -10,6 +10,8 @@ NUCLEO-F767ZI
 
 [STM32F767xx datasheet](https://www.st.com/resource/en/datasheet/stm32f767zi.pdf)
 
+[STM32F7 Reference](https://www.waveshare.com/w/upload/e/e1/STM32F7-Reference-EN.pdf)
+
 ### Motors
 RE 40 Ø40 mm, Graphite Brushes, 150 Watt
 
