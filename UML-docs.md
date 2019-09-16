@@ -6,9 +6,9 @@ Class Diagram:
 
 
 
-Activity Diagram
+Activity Diagram:
 
 
 ![activity diagram](docs/activity-diagram.png)
 
-[Download Umbrello file (right click -> Save as..)](docs/ottoUML.xmi)
+[Download Umbrello file (right click -> Save as ottoUML.xmi)](docs/ottoUML.xmi)
