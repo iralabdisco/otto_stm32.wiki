@@ -41,3 +41,7 @@ Pololu Dual G2 High-Power Motor Driver 24v18 Shield for Arduino
 [Product page](https://www.pololu.com/product/2518)
 
 [Documentation](https://www.pololu.com/docs/0J72/all)
+
+
+### Robotic Base
+[VolksBot R3](https://www.volksbot.de/rt3.php)
