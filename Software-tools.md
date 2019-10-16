@@ -1,7 +1,7 @@
 ## IDE and Libraries
 
 ### STM32CubeIDE
-Currently using STM32CubeIDE with default configuration and OpenOCD as debugger.
+Currently using STM32CubeIDE with default configuration.
 
 Steps for creating a new project:
 1) File > new > STM32Project
@@ -16,6 +16,22 @@ Steps for creating a new project:
 
 [STM32CubeMX guide](https://www.st.com/content/ccc/resource/technical/document/user_manual/10/c5/1a/43/3a/70/43/7d/DM00104712.pdf/files/DM00104712.pdf/jcr:content/translations/en.DM00104712.pdf)
 
+### Debugging
+Debug configuration:
+* Autostart local GDB server
+* Debug probe ST-LINK(ST-LINK GDB server)
+* Interface SWD
+* Access port 0-Cortex-M7
+* Reset behaviour: Software system reset
+* Enable Serial Wire viewer
+* Core clock 16Mhz
+* SWO Clock 2000 kHz
+* Port number 61235
+* Wait sync packet
+* Verify flash download
+* Enable live expressions
+
+IMPORTANT: to use live expressions variables have to be global (I don't know if this is a bug and it will be fixed in the future)
 
 ### Hardware Abstraction Layer
 [Documentation](https://www.st.com/content/ccc/resource/technical/document/user_manual/45/27/9c/32/76/57/48/b9/DM00189702.pdf/files/DM00189702.pdf/jcr:content/translations/en.DM00189702.pdf)
