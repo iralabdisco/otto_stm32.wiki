@@ -16,3 +16,6 @@
 [Mobile robots kinematics (slides 1-24)](https://chrome.deib.polimi.it/images/7/75/Robotics_03_Mobile_Robots_Kinematics.pdf)
 
 [KINEMATICS MODELS OF KINEMATICS MODELS OF MOBILE ROBOTS MOBILE ROBOTS (differential drive)](http://users.isr.ist.utl.pt/~mir/cadeiras/robmovel/Kinematics.pdf)
+
+### ROS
+[Publish odometry tutorial](http://wiki.ros.org/navigation/Tutorials/RobotSetup/Odom)
