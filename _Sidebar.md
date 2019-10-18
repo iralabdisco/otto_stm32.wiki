@@ -4,4 +4,3 @@
 * [Creating a project using C++ and rosserial](https://github.com/iralabdisco/otto/wiki/Creating-and-managing-a-new-project-using-Cpp-and-rosserial)
 * [UML Docs](https://github.com/iralabdisco/otto/wiki/UML-docs)
 * [Learning resources](https://github.com/iralabdisco/otto/wiki/Learning-resources)
-* [Convert Euler Angles to Quaternion](https://en.wikipedia.org/wiki/Conversion_between_quaternions_and_Euler_angles#Euler_Angles_to_Quaternion_Conversion)
