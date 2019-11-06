@@ -41,3 +41,14 @@ rosrun rosserial_stm32f7 make_libraries.py .
   * Rename main.cpp to main.c
   * Do your changes
   * Repeat step 4
+
+
+***
+
+On your computer install rosserial_server
+
+Usage: 
+
+```
+rosrun rosserial_server serial_node _port:=/dev/ttyACM0 _baud:=115200
+```
