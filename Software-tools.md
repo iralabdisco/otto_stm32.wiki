@@ -31,7 +31,7 @@ Debug configuration:
 * Verify flash download
 * Enable live expressions
 
-IMPORTANT: to use live expressions variables have to be global (I don't know if this is a bug and it will be fixed in the future)
+IMPORTANT: to use live expressions variables have to be global
 
 [Serial Wire Viewer docs](http://info.atollic.com/hs-fs/hub/460400/file-2413851466-pdf/Whitepapers/Atollic_Serial_wire_viewer_realtime_tracing_whitepaper.pdf?hsCtaTracking=c92954ee-825c-40d4-994a-b785f7d7a5c6%7Ca9fb94cd-a492-4ce1-a7a8-1ca091fb448c)
 
