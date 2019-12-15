@@ -14,7 +14,7 @@ NUCLEO-F767ZI
 
 [ARM Cortex-M7 User Guide](http://infocenter.arm.com/help/topic/com.arm.doc.dui0646c/DUI0646C_cortex_m7_dgug.pdf)
 
-[ARM Cortex-M8 Technical Reference](http://infocenter.arm.com/help/topic/com.arm.doc.ddi0489f/DDI0489F_cortex_m7_trm.pdf)
+[ARM Cortex-M7 Technical Reference](http://infocenter.arm.com/help/topic/com.arm.doc.ddi0489f/DDI0489F_cortex_m7_trm.pdf)
 
 ### Motors
 RE 40 Ø40 mm, Graphite Brushes, 150 Watt
