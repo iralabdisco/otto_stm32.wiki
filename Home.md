@@ -16,3 +16,5 @@ We tried Board <-> PC communication through rosserial. Unfortunately we couldn't
 I would recommend not to lose your time on it, but if you feel lucky you go to [this repo](https://github.com/fdila/rosserial_stm32f7).
 
 Good luck and have fun with OTTO!
+
+Test submodule
