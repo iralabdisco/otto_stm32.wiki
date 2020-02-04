@@ -5,5 +5,5 @@ Steps to build otto_controller source:
 1. Import otto_controller in STM32CubeIDE
 2. Rename main.cpp to main.c
 3. Double click on the .ioc file
-4. Click on "Device Configuration Tool Code Generator"
+4. Click on ["Device Configuration Tool Code Generator"](img/code-gen)
 5. Rename main.c to main.cpp
