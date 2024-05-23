@@ -1,6 +1,4 @@
-## Encoders perfboard
-
-![Encoders Perfboard](img/encoders_perfboard.png)
+TODO new perfboard and check pinout
 
 ## ST pinout
 
